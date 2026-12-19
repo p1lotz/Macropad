@@ -1,0 +1,8 @@
+*.lck
+*-backups/
+fp-info-cache
+
+CLAUDE.md
+AGENTS.md
+.claude/
+.cursor/
