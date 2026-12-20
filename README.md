@@ -27,6 +27,13 @@ Right now only 3 keys and the encoder are in use, the encoder for the volume and
 What else can I say, it has a 3x3 matrix with diodes, uses almost all the parts from the Hackpad kit (doesn't use the LEDs, screws, heat inserts and the extra switches and keycaps) and I have the XIAO on the BACK of the board to minimise the area of the board, to make it as compact as I can.
 The top panel uses M2 screws with I will supply them myself and the case uses M2 heat inserts, same idea.
 
+##
+## The finished build!
+Lads, 2 days ago the pcb arrived, and in 2 hours it was up and running. It works lovely, I love it and I am actively using it. 
+<img src="images/finished_1.jpg" width="600">
+<img src="images/finished_2.jpg" width="600">
+##
+
 ## BOM
 
 |          Part          | Qty |Price|Link|
